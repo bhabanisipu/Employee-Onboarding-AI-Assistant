@@ -8,7 +8,7 @@ def get_embedding_model():
 
     embedding_model = OllamaEmbeddings(
         model="all-minilm",
-        base_url="http://127.0.0.1:11434"
+        base_url=""
     )
 
     return embedding_model
