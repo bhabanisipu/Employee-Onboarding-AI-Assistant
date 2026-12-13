@@ -1,0 +1,34 @@
+[
+    {
+        "employee_id": "EMP001",
+        "name": "Rahul Sharma",
+        "department": "Engineering",
+        "role": "Software Developer",
+        "experience_level": "Fresher",
+        "onboarding_day": 1
+    },
+    {
+        "employee_id": "EMP002",
+        "name": "Priya Patel",
+        "department": "Human Resources",
+        "role": "HR Executive",
+        "experience_level": "Experienced",
+        "onboarding_day": 5
+    },
+    {
+        "employee_id": "EMP003",
+        "name": "Amit Kumar",
+        "department": "Finance",
+        "role": "Financial Analyst",
+        "experience_level": "Experienced",
+        "onboarding_day": 3
+    },
+    {
+        "employee_id": "EMP004",
+        "name": "Bhabani sankar sahoo",
+        "department": "Engineering",
+        "role": "AIML Engineering",
+        "experience_level": "Fresher",
+        "onboarding_day":2
+    }
+]

@@ -1,0 +1,140 @@
+{
+    "EMP001": [
+        {
+            "task_id": "TASK001",
+            "task": "Submit joining documents",
+            "status": "completed"
+        },
+        {
+            "task_id": "TASK002",
+            "task": "Set up company email and employee account",
+            "status": "completed"
+        },
+        {
+            "task_id": "TASK003",
+            "task": "Complete IT security training",
+            "status": "completed"
+        },
+        {
+            "task_id": "TASK004",
+            "task": "Set up development environment",
+            "status": "completed"
+        },
+        {
+            "task_id": "TASK005",
+            "task": "Meet assigned technical mentor",
+            "status": "pending"
+        },
+        {
+            "task_id": "TASK006",
+            "task": "Complete Engineering team orientation",
+            "status": "pending"
+        }
+    ],
+    "EMP002": [
+        {
+            "task_id": "TASK007",
+            "task": "Submit joining documents",
+            "status": "completed"
+        },
+        {
+            "task_id": "TASK008",
+            "task": "Complete HR orientation",
+            "status": "completed"
+        },
+        {
+            "task_id": "TASK009",
+            "task": "Review employee handbook and HR policies",
+            "status": "completed"
+        },
+        {
+            "task_id": "TASK010",
+            "task": "Complete IT security training",
+            "status": "pending"
+        },
+        {
+            "task_id": "TASK011",
+            "task": "Meet HR manager",
+            "status": "pending"
+        },
+        {
+            "task_id": "TASK012",
+            "task": "Review HR onboarding procedures",
+            "status": "pending"
+        }
+    ],
+    "EMP003": [
+        {
+            "task_id": "TASK013",
+            "task": "Submit joining documents",
+            "status": "completed"
+        },
+        {
+            "task_id": "TASK014",
+            "task": "Set up company email and employee account",
+            "status": "completed"
+        },
+        {
+            "task_id": "TASK015",
+            "task": "Complete IT security training",
+            "status": "completed"
+        },
+        {
+            "task_id": "TASK016",
+            "task": "Complete Finance department orientation",
+            "status": "pending"
+        },
+        {
+            "task_id": "TASK017",
+            "task": "Meet Finance team manager",
+            "status": "pending"
+        },
+        {
+            "task_id": "TASK018",
+            "task": "Review finance-related company procedures",
+            "status": "completed"
+        }
+    ],
+    "EMP004": [
+        {
+            "task_id": "TASK019",
+            "task": "Submit joining documents",
+            "status": "completed"
+        },
+        {
+            "task_id": "TASK020",
+            "task": "Set up company email and employee account",
+            "status": "completed"
+        },
+        {
+            "task_id": "TASK021",
+            "task": "Complete IT security training",
+            "status": "pending"
+        },
+        {
+            "task_id": "TASK022",
+            "task": "Set up Python and AI/ML development environment",
+            "status": "pending"
+        },
+        {
+            "task_id": "TASK023",
+            "task": "Set up Git and access the engineering repository",
+            "status": "pending"
+        },
+        {
+            "task_id": "TASK024",
+            "task": "Meet assigned AIML mentor",
+            "status": "pending"
+        },
+        {
+            "task_id": "TASK025",
+            "task": "Complete Engineering team orientation",
+            "status": "pending"
+        },
+        {
+            "task_id": "TASK026",
+            "task": "Review AI/ML project documentation",
+            "status": "pending"
+        }
+    ]
+}

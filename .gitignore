@@ -1,0 +1,14 @@
+employee_env/
+employee_env
+
+.env
+.env/
+
+vectorstore/
+vectorstore
+
+.env
+employee_env/
+__pycache__/
+.ipynb_checkpoints/
+vectorstore/

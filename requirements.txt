@@ -1,0 +1,14 @@
+langchain
+langchain-core
+langchain-community
+langchain-groq
+langchain-ollama
+langchain-chroma
+chromadb
+pypdf
+streamlit
+python-dotenv
+pydantic
+langsmith
+notebook
+ipykernel
